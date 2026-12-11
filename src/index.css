@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Barlow', Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #1b1c1e;
+    margin: 0;
+  }
+
+  .dark body {
+    background-color: #121315;
+    color: #f0f0ed;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Barlow Semi Condensed', 'Barlow', Arial, Helvetica, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

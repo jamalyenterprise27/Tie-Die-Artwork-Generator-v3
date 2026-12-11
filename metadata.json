@@ -1,0 +1,6 @@
+{
+  "name": "Tie Die Artwork Generator",
+  "description": "Pre-press drawing generator for flexible magnet dies (tie dies) with CMYK vector PDF and SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
